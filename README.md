@@ -1,5 +1,5 @@
-# riv26-ind330-references
-This repository contains references for the session IND330-Patterns for mitigating AI-powered security threats in financial services in re:Invent 2026.
+# re:Invent 2026 - IND330-Patterns for mitigating AI-powered security threats in financial services
+This repository contains take away references for the session attendees.
 
 ## References
 
