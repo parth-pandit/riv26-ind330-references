@@ -46,7 +46,7 @@ This repository contains take away references for the session attendees.
 | **VulnOps program** | [Amazon Inspector](https://aws.amazon.com/inspector/features/) | Continuously scans EC2, container images, Lambda, and code repos for known CVEs, and scores each one by network reachability and exploitability. |
 | | [AWS Continuum](https://aws.amazon.com/continuum/) | Takes findings from across your environment, proves which ones are exploitable, prioritizes them by business impact, and drives the fix. |
 | | [AWS Systems Manager Patch Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/patch-manager.html) | Applies OS and application patches across your fleet, using one patch policy for every account and Region in your organization. |
-| **AI-assisted defense** | [AWS Continuum (penetration testing)](https://aws.amazon.com/continuum/) | Runs on-demand penetration tests in hours instead of weeks, and returns proven vulnerabilities with ready-to-use fixes. |
+| **AI-assisted defense** | [AWS Continuum (penetration testing)](https://docs.aws.amazon.com/securityagent/latest/userguide/perform-penetration-test.html) | Runs on-demand penetration tests in hours instead of weeks, and returns proven vulnerabilities with ready-to-use fixes. |
 | | [Amazon GuardDuty](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-iam.html) | Uses machine learning to learn normal behavior for each identity and flags API activity that matches attacker techniques. |
 | | [Amazon Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html) | Checks prompts and responses in your GenAI apps, blocks prompt attacks, and masks sensitive data such as PII. |
 
