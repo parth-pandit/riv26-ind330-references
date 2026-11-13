@@ -5,7 +5,7 @@ This repository contains take away references for the session attendees.
 
 * TODO: Add the high-level talk summary
     * Add the risk, challenges, mitigations, and solution details for all 7 patterns
-    * Add the van diagram
+    * Add the Venn diagram
 
 ## Further learning
 
