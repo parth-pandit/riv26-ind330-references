@@ -10,7 +10,21 @@ This repository contains take away references for the session attendees.
 ## Further learning
 
 * ["Dear CEO" letter from European Central Bank (ECB)](https://www.bankingsupervision.europa.eu/press/letterstobanks/shared/pdf/2026/ssm.2026_letter_on_AI_enabled_cybersecurity_threats.en.pdf)
-* 
+* [AWS Security Services Best Practices](https://aws.github.io/aws-security-services-best-practices/)
+
+## AWS Services aligned to mitigation patterns
+
+### Outside-in
+
+[TODO] Add a table with three columns - Pattern, Tool with link, Description of how the tool can help
+
+### Inside-out
+
+[TODO] Add a table with three columns - Pattern, Tool with link, Description of how the tool can help
+
+### Outside-in and Inside-out
+
+[TODO] Add a table with three columns - Pattern, Tool with link, Description of how the tool can help
 
 ## References used
 
