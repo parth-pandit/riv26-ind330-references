@@ -16,15 +16,40 @@ This repository contains take away references for the session attendees.
 
 ### Outside-in
 
-[TODO] Add a table with three columns - Pattern, Tool with link, Description of how the tool can help
+| Pattern | Tool | How the tool can help |
+|---|---|---|
+| **Attack surface reduction** | [AWS WAF](https://docs.aws.amazon.com/waf/latest/developerguide/aws-fms-pricing.html) | Inspects web requests to your applications and APIs, and blocks common exploits and bots before they reach your code. |
+| | [AWS Network Firewall (active threat defense)](https://docs.aws.amazon.com/network-firewall/latest/developerguide/aws-managed-rule-groups-atd.html) | Blocks traffic to and from known attacker infrastructure, using rules that AWS updates from Amazon threat intelligence. |
+| | [AWS Verified Access](https://docs.aws.amazon.com/verified-access/latest/ug/what-is-verified-access.html) | Replaces the VPN. It checks the user and device on every request to every app, which makes it hard for an attacker to move from one app to the next. |
+| **Third-party software supply chain** | [Amazon Inspector SBOM export](https://docs.aws.amazon.com/inspector/latest/user/sbom-export.html) | Builds an inventory of every open-source and third-party component you run, so you can find affected apps quickly when a new CVE is published. |
+| | [AWS CodeArtifact](https://docs.aws.amazon.com/codeartifact/latest/ug/package-version-age-gating.html) | Controls which packages enter your builds. It can hold back brand-new versions for a few days and stop public packages from replacing your internal ones. |
+| | [AWS Artifact](https://docs.aws.amazon.com/artifact/latest/ug/what-is-aws-artifact.html) | Gives on-demand security and compliance reports for AWS and for software vendors on AWS Marketplace, so you can check a supplier before you rely on it. |
 
 ### Inside-out
 
-[TODO] Add a table with three columns - Pattern, Tool with link, Description of how the tool can help
+| Pattern | Tool | How the tool can help |
+|---|---|---|
+| **Modernization & tech-debt reduction** | [AWS Transform](https://docs.aws.amazon.com/transform/latest/launchguide/aws-transform.html) | Uses AI agents to migrate and modernize legacy workloads, such as VMware, mainframe, and .NET, which removes end-of-life software that attackers target. |
+| | [Kiro](https://kiro.dev/docs/) | Reads and explains old code, then rewrites it from specs, with your security standards enforced through steering rules. |
+| | [AWS serverless services](https://aws.amazon.com/serverless/) | Moves capacity planning and patching to AWS, so a whole layer of legacy maintenance is no longer yours to manage. |
+| **AppSec in the AI-DLC** | [Kiro + AWS Continuum](https://docs.aws.amazon.com/securityagent/latest/userguide/code-review-ide-integration.html) | Runs STRIDE threat model reviews on your specs before code is written, scans changed code as you build, and applies fixes from inside the IDE. |
+| | [AWS Continuum](https://aws.amazon.com/continuum/) | Proves in an isolated sandbox which code findings can actually be exploited, ranks them by business impact, and sends patches to developers. |
+| | [Amazon Inspector code security](https://docs.aws.amazon.com/inspector/latest/user/code-security-assessments.html) | Scans your own source code, third-party dependencies, and Infrastructure as Code for vulnerabilities. |
+| **Secrets management & credential hygiene** | [AWS Secrets Manager](https://docs.aws.amazon.com/secretsmanager/latest/userguide/intro.html) | Removes hard-coded secrets from code and rotates them on a schedule, replacing long-lived secrets with short-lived ones. |
+| | [IAM Identity Center](https://docs.aws.amazon.com/singlesignon/latest/userguide/what-is.html) | Manages workforce access to all your AWS accounts and apps from one place, with one point of federation to your identity provider. |
+| | [IAM Access Analyzer](https://docs.aws.amazon.com/IAM/latest/UserGuide/what-is-access-analyzer.html) | Finds resources shared outside your organization, checks policies against your standards, and generates least-privilege policies from real activity. |
 
 ### Outside-in and Inside-out
 
-[TODO] Add a table with three columns - Pattern, Tool with link, Description of how the tool can help
+| Pattern | Tool | How the tool can help |
+|---|---|---|
+| **VulnOps program** | [Amazon Inspector](https://aws.amazon.com/inspector/features/) | Continuously scans EC2, container images, Lambda, and code repos for known CVEs, and scores each one by network reachability and exploitability. |
+| | [AWS Continuum](https://aws.amazon.com/continuum/) | Takes findings from across your environment, proves which ones are exploitable, prioritizes them by business impact, and drives the fix. |
+| | [AWS Systems Manager Patch Manager](https://docs.aws.amazon.com/systems-manager/latest/userguide/patch-manager.html) | Applies OS and application patches across your fleet, using one patch policy for every account and Region in your organization. |
+| **AI-assisted defense** | [AWS Continuum (penetration testing)](https://aws.amazon.com/continuum/) | Runs on-demand penetration tests in hours instead of weeks, and returns proven vulnerabilities with ready-to-use fixes. |
+| | [Amazon GuardDuty](https://docs.aws.amazon.com/guardduty/latest/ug/guardduty_finding-types-iam.html) | Uses machine learning to learn normal behavior for each identity and flags API activity that matches attacker techniques. |
+| | [Amazon Bedrock Guardrails](https://docs.aws.amazon.com/bedrock/latest/userguide/guardrails.html) | Checks prompts and responses in your GenAI apps, blocks prompt attacks, and masks sensitive data such as PII. |
+
 
 ## References used
 
