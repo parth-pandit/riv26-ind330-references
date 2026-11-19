@@ -12,6 +12,7 @@ This repository contains take away references for the session attendees.
 * ["Dear CEO" letter from European Central Bank (ECB)](https://www.bankingsupervision.europa.eu/press/letterstobanks/shared/pdf/2026/ssm.2026_letter_on_AI_enabled_cybersecurity_threats.en.pdf)
 * [AWS Security Services Best Practices](https://aws.github.io/aws-security-services-best-practices/)
 * [AWS Security Health Improvement Program](https://aws.amazon.com/security/security-health-improvement-program/)
+* [Amazon Threat Intelligence observations on how threat actors running cybercrime campaigns with ARTEX AI agents](https://aws.amazon.com/blogs/security/amazon-threat-intelligence-observes-threat-actors-running-cybercrime-campaigns-with-artex-ai-agents/)
 
 ## AWS Services aligned to mitigation patterns
 
